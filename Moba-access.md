@@ -1,7 +1,7 @@
-### O **MobaXterm**, é um terminal aprimorado para Windows, cliente SSH com guias, ferramentas de rede mais. 
-### Utilizamos o mesmo para conectar com as **máquinas** do LAMCE e nosso **servidor**. A plataforma começou a ser bastante usada no início da pandemia do Covid-19, tendo em vista a adaptação das atividades presenciais do laboratório para o remoto.
+O **MobaXterm**, é um terminal aprimorado para Windows, cliente SSH com guias, ferramentas de rede mais. 
+Utilizamos o mesmo para conectar com as **máquinas** do LAMCE e nosso **servidor**. A plataforma começou a ser bastante usada no início da pandemia do Covid-19, tendo em vista a adaptação das atividades presenciais do laboratório para o remoto.
 
-Acesso ao servidor CENDAS (ire.0038):
+### Acesso ao servidor CENDAS (ire.0038):
 
-![](https://media.discordapp.net/attachments/748228826395443273/868503190352592897/unknown.png?width=841&height=559)
+![Clique em Sessions > New session > SSH e insira os parâmetros acima](https://media.discordapp.net/attachments/748228826395443273/868503190352592897/unknown.png?width=841&height=559)
 

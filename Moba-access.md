@@ -8,7 +8,12 @@ _Clique em Sessions > New session > SSH e insira os parâmetros abaixo:_
 ![](https://media.discordapp.net/attachments/748228826395443273/868503190352592897/unknown.png?width=841&height=559)
 
 ### Criação do túnel:
-_Clique em Sessions > New session > SSH e insira os parâmetros abaixo:_
+_Clique em Tools > MobaSSHTunnel (post forwarding) ou em Tunneling > New SSH Tunnel > e insira os parâmetros abaixo:_
 ![](https://media.discordapp.net/attachments/748228826395443273/868503482490028042/unknown.png?width=806&height=559)
+
+_Clique em save, salve com um nome de identificação e terá este resultado:_
 ![](https://media.discordapp.net/attachments/748228826395443273/868505423941099581/unknown.png)
+
+### Inicialização do túnel e senhas:
+
 ***

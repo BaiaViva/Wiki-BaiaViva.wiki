@@ -4,8 +4,11 @@ Utilizamos o mesmo para conectar com as **máquinas** do LAMCE e nosso **servido
 ***
 
 ### Acesso ao servidor CENDAS (ire.0038):
-
+_Clique em Sessions > New session > SSH e insira os parâmetros abaixo:_
 ![](https://media.discordapp.net/attachments/748228826395443273/868503190352592897/unknown.png?width=841&height=559)
 
-_Clique em Sessions > New session > SSH e insira os parâmetros acima_
-
+### Criação do túnel:
+_Clique em Sessions > New session > SSH e insira os parâmetros abaixo:_
+![](https://media.discordapp.net/attachments/748228826395443273/868503482490028042/unknown.png?width=806&height=559)
+![](https://media.discordapp.net/attachments/748228826395443273/868505423941099581/unknown.png)
+***

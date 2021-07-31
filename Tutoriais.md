@@ -12,4 +12,5 @@
 #### Criação de projeções em composição colorida
 - https://github.com/BaiaViva/True-Color
 
-E mentoria teórica de **Meteorologia e Dados Via Satélite** por [Fabio Hochleitner](https://www.linkedin.com/in/fabioh/) 
+#### Mentoria teórica 
+- **Meteorologia e Dados Via Satélite** por [Fabio Hochleitner](https://www.linkedin.com/in/fabioh/) 

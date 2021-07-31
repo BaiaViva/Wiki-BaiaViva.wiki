@@ -47,4 +47,8 @@ Referente às projeções de Composição colorida.
 
 Os arquivos do diretório ShellScript são os responsáveis (junto com crontab) por automatizar os processos de criação de projeções.
 
+### Crontab
+![](https://i.imgur.com/ESCOaBh.png)
+
+E a partir da execução dos shellscripts no crontab, somos capazes de automatizar os processos de plotar imagens.
 
